@@ -1,0 +1,16 @@
+{
+  "name": "chgbump-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Rewrite a changelog Unreleased section from conventional commit titles.",
+  "author": "C. Mercer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/commits.ts && node --experimental-strip-types --check src/chgbump.ts && node --experimental-strip-types --check tests/chgbump.test.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
